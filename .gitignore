@@ -1,0 +1,41 @@
+# PHP
+*.php~
+*.phtml
+*.shtml
+.env
+.env.local
+.env.*.local
+
+# Composer
+/vendor/
+composer.lock
+composer.phar
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+cache/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PHP-specific
+/node_modules/
+npm-debug.log
+yarn-error.log
